@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-label="Deeksha Nayak, AWS Cloud and DevOps" fill="none">
+<style>
+.sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif} .mono{font-family:'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace}
+@keyframes up{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.flow{animation:flow 1s linear infinite}
+</style>
+<rect x="0.75" y="0.75" width="418.5" height="248.5" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<circle cx="22" cy="22" r="6" fill="#ff5f56"/>
+<circle cx="42" cy="22" r="6" fill="#ffbd2e"/>
+<circle cx="62" cy="22" r="6" fill="#27c93f"/>
+<text x="22" y="66" xml:space="preserve" class="mono" font-size="17" font-weight="600" fill="#1f2328">$ whoami</text>
+<text x="22" y="92" xml:space="preserve" class="mono" font-size="17" font-weight="600" fill="#4d7c0f">Deeksha Nayak</text>
+<text x="22" y="116" xml:space="preserve" class="mono" font-size="17" font-weight="600" fill="#4d7c0f">AWS Cloud &amp; DevOps</text>
+<text x="22" y="150" xml:space="preserve" class="mono" font-size="17" font-weight="600" fill="#1f2328">$ cat certification.txt</text>
+<text x="22" y="176" xml:space="preserve" class="mono" font-size="17" font-weight="600" fill="#4d7c0f">● AWS Certified Solutions</text>
+<text x="22" y="200" xml:space="preserve" class="mono" font-size="17" font-weight="600" fill="#4d7c0f">  Architect – Associate</text>
+<text x="22" y="232" xml:space="preserve" class="mono" font-size="17" font-weight="600" fill="#0d9488">$ echo "build. automate. scale."</text>
+</svg>

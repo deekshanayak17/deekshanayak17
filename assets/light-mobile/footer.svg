@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="110" viewBox="0 0 420 110" role="img" aria-label="Thanks for stopping by" fill="none">
+<style>
+.sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif} .mono{font-family:'Fira Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Courier New', monospace}
+@keyframes up{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.flow{animation:flow 1s linear infinite}
+</style>
+<rect x="0.75" y="0.75" width="418.5" height="108.5" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+<text x="210" y="46" class="mono" font-size="20" font-weight="700" text-anchor="middle" fill="#1f2328">Thanks for stopping by</text>
+<text x="210" y="76" class="mono" font-size="15" font-weight="600" text-anchor="middle" fill="#4d7c0f">✓ deployment successful</text>
+</svg>

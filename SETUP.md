@@ -13,6 +13,8 @@ python3 generator/gen.py .
 THEME=dark python3 generator/build.py .
 THEME=light python3 generator/build.py .
 python3 generator/readme.py .
+THEME=dark python3 generator/mobile.py .
+THEME=light python3 generator/mobile.py .
 ```
 
 The script regenerates the terminal header, about, skills, experience, credentials, section dividers, contact badges and project cards under `assets/dark/` and `assets/light/`.
