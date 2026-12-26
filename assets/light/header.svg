@@ -1,14 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Deeksha Nayak — AWS Cloud and DevOps">
-<style>.mono{font-family:'Fira Code','Courier New',monospace}.sans{font-family:Arial,Helvetica,sans-serif}</style>
-
-<rect x="1" y="1" width="898" height="258" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
-<path d="M0 42H900" stroke="#d0d7de"/><path d="M14 1H886Q899 1 899 14V42H1V14Q1 1 14 1Z" fill="#f6f8fa"/>
-<circle cx="25" cy="21" r="6" fill="#ff5f56"/><circle cx="47" cy="21" r="6" fill="#ffbd2e"/><circle cx="69" cy="21" r="6" fill="#27c93f"/>
-<text x="450" y="26" text-anchor="middle" class="mono" font-size="12" fill="#59636e">deeksha@cloud: ~/portfolio</text>
-<text x="32" y="91" class="mono" font-size="16" font-weight="700" fill="#0d9488">$ whoami</text>
-<text x="32" y="132" class="sans" font-size="30" font-weight="700" fill="#1f2328">Deeksha Nayak</text>
-<text x="32" y="165" class="mono" font-size="18" fill="#0284c7">AWS Cloud &amp; DevOps</text>
-<text x="32" y="205" class="mono" font-size="14" fill="#59636e">$ cat focus.txt</text>
-<text x="32" y="230" class="mono" font-size="15" fill="#4d7c0f">Build. Automate. Scale. Secure.</text>
-<text x="820" y="185" text-anchor="middle" class="mono" font-size="86" font-weight="700" fill="#0d9488" opacity=".10">&gt;_</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Terminal: Deeksha Nayak, AWS Cloud and DevOps">
+<style>
+  text { font-family: 'Fira Code','JetBrains Mono','Courier New',monospace; font-size: 18px; }
+  .p { fill: #0d9488; font-weight: 700; }
+  .cmd { fill: #1f2328; }
+  .res { fill: #4d7c0f; font-weight: 600; }
+  .title { fill: #59636e; font-size: 13px; }
+  .big { fill: #0d9488; opacity: .08; font-size: 150px; font-weight: 700; }
+</style>
+<defs><clipPath id="c0"><rect x="56" y="76" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.0s" repeatCount="indefinite" keyTimes="0.00000;0.04000;0.04460;0.04920;0.05380;0.05840;0.06300" values="0;11;22;33;44;55;66"/></rect></clipPath><clipPath id="c1"><rect x="56" y="104" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.0s" repeatCount="indefinite" keyTimes="0.00000;0.10000;0.10460;0.10920;0.11380;0.11840;0.12300;0.12760;0.13220;0.13680;0.14140;0.14600;0.15060;0.15520;0.15980;0.16440;0.16900;0.17360;0.17820;0.18280;0.18740;0.19200;0.19660;0.20120;0.20580;0.21040;0.21500;0.21960;0.22420;0.22880;0.23340;0.23800;0.24260;0.24720;0.25180;0.25640;0.26100" values="0;11;22;33;44;55;66;77;88;99;110;121;132;143;154;165;176;187;198;209;220;231;242;253;264;275;286;297;308;319;330;341;352;363;374;385;396"/></rect></clipPath><clipPath id="c2"><rect x="56" y="140" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.0s" repeatCount="indefinite" keyTimes="0.00000;0.24000;0.24460;0.24920;0.25380;0.25840;0.26300;0.26760;0.27220;0.27680;0.28140;0.28600;0.29060;0.29520;0.29980;0.30440;0.30900;0.31360;0.31820;0.32280;0.32740;0.33200" values="0;11;22;33;44;55;66;77;88;99;110;121;132;143;154;165;176;187;198;209;220;231"/></rect></clipPath><clipPath id="c3"><rect x="56" y="168" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.0s" repeatCount="indefinite" keyTimes="0.00000;0.43000;0.43460;0.43920;0.44380;0.44840;0.45300;0.45760;0.46220;0.46680;0.47140;0.47600;0.48060;0.48520;0.48980;0.49440;0.49900;0.50360;0.50820;0.51280;0.51740;0.52200;0.52660;0.53120;0.53580;0.54040;0.54500;0.54960;0.55420;0.55880;0.56340;0.56800;0.57260;0.57720;0.58180;0.58640;0.59100;0.59560;0.60020;0.60480;0.60940;0.61400;0.61860;0.62320;0.62780;0.63240;0.63700;0.64160" values="0;11;22;33;44;55;66;77;88;99;110;121;132;143;154;165;176;187;198;209;220;231;242;253;264;275;286;297;308;319;330;341;352;363;374;385;396;407;418;429;440;451;462;473;484;495;506;517"/></rect></clipPath><clipPath id="c4"><rect x="56" y="204" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.0s" repeatCount="indefinite" keyTimes="0.00000;0.55000;0.55460;0.55920;0.56380;0.56840;0.57300;0.57760;0.58220;0.58680;0.59140;0.59600" values="0;11;22;33;44;55;66;77;88;99;110;121"/></rect></clipPath><clipPath id="c5"><rect x="56" y="232" width="0" height="26"><animate attributeName="width" calcMode="discrete" dur="14.0s" repeatCount="indefinite" keyTimes="0.00000;0.64000;0.64460;0.64920;0.65380;0.65840;0.66300;0.66760;0.67220;0.67680;0.68140;0.68600;0.69060;0.69520;0.69980;0.70440;0.70900;0.71360;0.71820;0.72280;0.72740;0.73200;0.73660;0.74120;0.74580;0.75040;0.75500;0.75960;0.76420;0.76880;0.77340;0.77800" values="0;11;22;33;44;55;66;77;88;99;110;121;132;143;154;165;176;187;198;209;220;231;242;253;264;275;286;297;308;319;330;341"/></rect></clipPath>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0d9488"/><stop offset="1" stop-color="#0284c7"/></linearGradient></defs>
+<rect width="900" height="300" rx="14" fill="#ffffff"/>
+<rect x="1" y="1" width="898" height="298" rx="13" fill="none" stroke="#d0d7de" stroke-width="2"/>
+<rect x="1" y="1" width="898" height="38" rx="13" fill="#f6f8fa"/>
+<rect x="1" y="26" width="898" height="14" fill="#f6f8fa"/>
+<circle cx="26" cy="20" r="6" fill="#ff5f56"/><circle cx="48" cy="20" r="6" fill="#ffbd2e"/><circle cx="70" cy="20" r="6" fill="#27c93f"/>
+<text x="450" y="25" text-anchor="middle" class="title">deeksha@cloud: ~/deekshanayak17</text>
+<text x="610" y="215" class="big">&gt;_</text>
+<rect x="0" y="296" width="900" height="3" fill="url(#g)" opacity=".8"/>
+<rect x="808" y="96" width="14" height="14" rx="3" fill="#0284c7"><animate attributeName="y" values="96;82;96" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="846" y="150" width="10" height="10" rx="2" fill="#4d7c0f"><animate attributeName="y" values="150;166;150" dur="2.4s" repeatCount="indefinite"/></rect>
+<circle cx="760" cy="232" r="6" fill="#0d9488"><animate attributeName="cy" values="232;216;232" dur="2.8s" repeatCount="indefinite"/></circle>
+<text x="30" y="96" class="p">$</text><text x="56" y="96" class="cmd" textLength="66" lengthAdjust="spacing" clip-path="url(#c0)">whoami</text><text x="56" y="124" class="res" textLength="396" lengthAdjust="spacing" clip-path="url(#c1)">Deeksha Nayak  ·  AWS Cloud &amp; DevOps</text><text x="30" y="160" class="p">$</text><text x="56" y="160" class="cmd" textLength="231" lengthAdjust="spacing" clip-path="url(#c2)">cat certification.txt</text><text x="56" y="188" class="res" textLength="517" lengthAdjust="spacing" clip-path="url(#c3)">● AWS Certified Solutions Architect – Associate</text><text x="30" y="224" class="p">$</text><text x="56" y="224" class="cmd" textLength="121" lengthAdjust="spacing" clip-path="url(#c4)">echo $MOTTO</text><text x="56" y="252" class="res" textLength="341" lengthAdjust="spacing" clip-path="url(#c5)">build. automate. scale. secure.</text>
+<text x="30" y="284" class="p">$</text><rect x="56" y="267" width="11" height="22" fill="#0d9488"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/></rect>
 </svg>

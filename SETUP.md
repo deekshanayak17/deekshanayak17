@@ -9,7 +9,10 @@ Requirements: Python 3.9+ (standard library only).
 Run from the repository root:
 
 ```bash
-python3 generator/generate.py
+python3 generator/gen.py .
+THEME=dark python3 generator/build.py .
+THEME=light python3 generator/build.py .
+python3 generator/readme.py .
 ```
 
 The script regenerates the terminal header, about, skills, experience, credentials, section dividers, contact badges and project cards under `assets/dark/` and `assets/light/`.
